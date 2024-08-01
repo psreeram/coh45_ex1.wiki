@@ -3,6 +3,7 @@ Documenting how I setup the development environment to try out ROS2 coding sampl
 1) What is the development environment that I have in place
 * ROS2 Humble distro is installed within WSL2 environment (Ubuntu distro) in my Windows 11
 * VS Code is installed in Windows 11 and accesses the python code in WSL2 using WSL Extension in VS Code.
+(Video reference: https://www.youtube.com/watch?v=F3n0SMAFheM)
 
 2) Git was installed in Ubuntu within WSL2 for version control of your ROS2 code.
    
