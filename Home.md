@@ -46,7 +46,13 @@ with this step the ROS2 package is setup for the actual code addition
 * git commit -m "Initial commit"
 
 10) Push the existing local git repo (which means all the ROS2 workspace files) into GitHub
-* 
+* Test the SSH connection using the following command and check the success message
+ssh -T git@github.com
+* Add Remote Repository to the local git repo (this is using SSH and not HTTPS)
+git remote set-url origin git@github.com:psreeram/coh45_ex1.git
+* Push your code to the remote repository (GitHub)
+git push -u origin main
+* You can refresh the Github repo to see the whole ROS2 workspace files reflected there.
 
 
 
